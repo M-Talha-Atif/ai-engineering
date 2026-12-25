@@ -1,0 +1,12 @@
+{"id": "q01", "question": "How long does standard shipping take?", "relevant": ["shipping#0"]}
+{"id": "q02", "question": "How much does express shipping cost?", "relevant": ["shipping#0"]}
+{"id": "q03", "question": "Is shipping free for large orders?", "relevant": ["shipping#0", "shipping#1"]}
+{"id": "q04", "question": "Where can I find the tracking number for my parcel?", "relevant": ["shipping#1"]}
+{"id": "q05", "question": "Who pays customs fees and import taxes?", "relevant": ["shipping#2"]}
+{"id": "q06", "question": "How many days do I have to return a book?", "relevant": ["returns#0"]}
+{"id": "q07", "question": "My book arrived damaged. Can I send it back?", "relevant": ["returns#0", "returns#1"]}
+{"id": "q08", "question": "When will my refund arrive after I return a book?", "relevant": ["returns#1"]}
+{"id": "q09", "question": "Can I return an ebook after downloading it?", "relevant": ["returns#1"]}
+{"id": "q10", "question": "How do I reset my password?", "relevant": ["accounts#0"]}
+{"id": "q11", "question": "How do I delete my account?", "relevant": ["accounts#1"]}
+{"id": "q12", "question": "What happens to my ebooks and order history if I delete my account?", "relevant": ["accounts#1", "accounts#2"]}
